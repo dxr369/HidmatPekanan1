@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Hidmat</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🕌 Dashboard Hidmat</h1>
+            <p class="subtitle">Pengelolaan Hidmat Jamaah</p>
+        </header>
+
+        <!-- Section Saldo -->
+        <section class="card saldo-section">
+            <h2>💰 Saldo Keuangan</h2>
+            <p class="period">Periode: <span id="periode-saldo">Minggu ini</span></p>
+            
+            <div class="saldo-grid">
+                <div class="saldo-item income">
+                    <span class="label">Penerimaan</span>
+                    <span class="amount" id="penerimaan">Rp 0</span>
+                </div>
+                <div class="saldo-item expense">
+                    <span class="label">Pengeluaran</span>
+                    <span class="amount" id="pengeluaran">Rp 0</span>
+                </div>
+                <div class="saldo-item balance">
+                    <span class="label">Saldo</span>
+                    <span class="amount" id="saldo">Rp 0</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Jadwal -->
+        <section class="card jadwal-section">
+            <h2>📋 Jadwal Penjemputan & Pengantaran</h2>
+            <div class="table-container">
+                <table id="jadwal-table">
+                    <thead>
+                        <tr>
+                            <th>Tanggal</th>
+                            <th>Jam</th>
+                            <th>Tipe</th>
+                            <th>Asal Negara</th>
+                            <th>Tujuan</th>
+                            <th>Biaya</th>
+                            <th>Ditanggung</th>
+                        </tr>
+                    </thead>
+                    <tbody id="jadwal-body">
+                        <tr>
+                            <td colspan="7" class="loading">Memuat data...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Section Petugas -->
+        <section class="card petugas-section">
+            <h2>👥 Daftar Petugas Hidmat</h2>
+            <div class="petugas-grid" id="petugas-list">
+                <div class="loading">Memuat data...</div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>© Dashboard Hidmat</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
